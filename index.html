@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coffee Shop</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- DARK MODE TOGGLE -->
+    <div class="theme-toggle">
+        <span>☀️</span>
+        <label class="switch">
+            <input type="checkbox" id="themeSwitch">
+            <span class="slider round"></span>
+        </label>
+        <span>🌙</span>
+    </div>
+
+    <!-- HEADER -->
+    <header class="hero fade-in">
+        <div class="overlay"></div>
+        <h1>Café Modern 2025</h1>
+        <p>10 Aneka Minuman Kopi & Es Premium</p>
+    </header>
+
+    <!-- OWNER -->
+    <section class="owner fade-in">
+        <img src="7a5b8ce9-27c7-4768-8ada-43720b2377e0.jfif" alt="Owner">
+        <div>
+            <h2>Pemilik Café</h2>
+            <p>Selamat datang! Nikmati minuman terbaik racikan barista profesional.</p>
+        </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="menu-section fade-in">
+        <h2>Menu Minuman</h2>
+        <div id="menuContainer" class="menu-grid">
+            <!-- Menu akan muncul otomatis dari script.js -->
+        </div>
+    </section>
+
+    <!-- CART -->
+    <section class="cart-section fade-in">
+        <h2>Keranjang Belanja</h2>
+        <div id="cartItems"></div>
+
+        <button id="clearCart" class="clear-btn">Hapus Semua Pesanan</button>
+
+        <div class="total-box">
+            <p><strong>Total: </strong> Rp <span id="totalPrice">0</span></p>
+            <a id="waLink" href="#" target="_blank" class="wa-button">Pesan via WhatsApp</a>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
